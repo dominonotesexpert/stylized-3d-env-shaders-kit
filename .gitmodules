@@ -1,0 +1,55 @@
+[submodule "demos/01a_sunshine_clouds2"]
+	path = demos/01a_sunshine_clouds2
+	url = https://github.com/Bonkahe/SunshineClouds2.git
+	branch = main
+	shallow = true
+[submodule "demos/01b_clayjohn_volumetric_clouds"]
+	path = demos/01b_clayjohn_volumetric_clouds
+	url = https://github.com/clayjohn/godot-volumetric-cloud-demo.git
+	branch = main
+	shallow = true
+[submodule "demos/02_sky3d"]
+	path = demos/02_sky3d
+	url = https://github.com/TokisanGames/Sky3D.git
+	branch = main
+	shallow = true
+[submodule "demos/03_godot_grass"]
+	path = demos/03_godot_grass
+	url = https://github.com/2Retr0/GodotGrass.git
+	branch = main
+	shallow = true
+[submodule "demos/04_ez_tree"]
+	path = demos/04_ez_tree
+	url = https://github.com/dgreenheck/ez-tree.git
+	branch = main
+	shallow = true
+[submodule "demos/05_godot_ocean_waves"]
+	path = demos/05_godot_ocean_waves
+	url = https://github.com/2Retr0/GodotOceanWaves.git
+	branch = main
+	shallow = true
+[submodule "demos/06a_tidewater_webgpu"]
+	path = demos/06a_tidewater_webgpu
+	url = https://github.com/dgreenheck/tidewater.git
+	branch = main
+	shallow = true
+[submodule "demos/06b_gdquest_godot_shaders"]
+	path = demos/06b_gdquest_godot_shaders
+	url = https://github.com/gdquest-demos/godot-shaders.git
+	branch = main
+	shallow = true
+[submodule "demos/06c_three_good_godrays"]
+	path = demos/06c_three_good_godrays
+	url = https://github.com/Ameobea/three-good-godrays.git
+	branch = main
+	shallow = true
+[submodule "demos/07a_summer_cycle_ghibli"]
+	path = demos/07a_summer_cycle_ghibli
+	url = https://github.com/StarKnightt/summer-cycle.git
+	branch = master
+	shallow = true
+[submodule "demos/07b_threejs_paint_shader"]
+	path = demos/07b_threejs_paint_shader
+	url = https://github.com/SeloSlav/threejs-stylized-paint-shader.git
+	branch = main
+	shallow = true
