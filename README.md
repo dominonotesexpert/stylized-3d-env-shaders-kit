@@ -1,7 +1,7 @@
 # Stylized 3D Environment Shaders — 7-Layer Open-Source Debug Kit
 
 <p align="center">
-  <strong>English</strong> | <a href="README.zh-CN.md">简体中文</a>
+  <strong>English</strong> | <a href="README.zh-CN.md">简体中文</a> | <a href="README.ja.md">日本語</a> | <a href="README.ko.md">한국어</a>
 </p>
 
 > A lightweight, Git-submodule-based debug & showcase workbench curating **11 live-tested open-source stylized 3D environment shader repositories** (`13,983★` total, all MIT / zlib code) across **7 architectural layers** (Godot 4 + Three.js + WebGPU).

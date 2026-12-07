@@ -1,7 +1,7 @@
 # 风格化 3D 环境 Shader 完整 7 层开源工程调试工作台
 
 <p align="center">
-  <a href="README.md">English</a> | <strong>简体中文</strong>
+  <a href="README.md">English</a> | <strong>简体中文</strong> | <a href="README.ja.md">日本語</a> | <a href="README.ko.md">한국어</a>
 </p>
 
 > 风格化 3D 环境着色器 7 层开源工程调试工作台（Godot 4 + Three.js + WebGPU）
